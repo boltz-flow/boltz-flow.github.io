@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Boltz-Flow orbital B</title>
+  <rect width="64" height="64" rx="13" fill="#18191b"/>
+  <defs>
+    <mask id="passing-orbit" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="white"/>
+      <path d="M5.6 45.5C14.5 48.7 45.8 34.4 57.5 21.2" fill="none" stroke="black" stroke-width="8.2"/>
+    </mask>
+  </defs>
+  <path fill="#ff7944" fill-rule="evenodd" mask="url(#passing-orbit)" d="M20.8 8H39.5C48.8 8 53.5 13.5 51.1 22.4C49.8 27.1 47.1 30.1 43.2 32C47.3 33.7 48.7 37.2 47.5 42.1C45.4 50.8 39.8 56 29.2 56H9.2L20.8 8ZM28.8 17.8L26.4 27.3H35.2C38.8 27.3 41 25.7 41.8 22.4C42.5 19.5 41 17.8 37.7 17.8H28.8ZM24.4 36.1L22 46.2H30.8C34.7 46.2 37.1 44.6 37.9 41.1C38.7 37.9 37.1 36.1 33.7 36.1H24.4Z"/>
+  <path fill="none" stroke="#ffad72" stroke-linecap="round" stroke-width="4" d="M10.8 34.1C5.8 38.1 2.5 42 4.4 44.5C9.7 51.8 46.6 35.8 57.5 21.2C60.3 17.5 60 14.9 55.3 15.2"/>
+</svg>

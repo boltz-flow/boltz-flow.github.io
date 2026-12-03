@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Boltz-Flow · orbital monogram</title>
+  <defs>
+    <linearGradient id="body" x1="13" y1="7" x2="47" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffa568"/><stop offset=".54" stop-color="#ff8249"/><stop offset="1" stop-color="#f46439"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="5" y1="44" x2="59" y2="15" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ef6036"/><stop offset=".52" stop-color="#ff9f60"/><stop offset="1" stop-color="#ffc686"/>
+    </linearGradient>
+    <mask id="passing-orbit" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="white"/>
+      <path d="M5.6 45.5C14.5 48.7 45.8 34.4 57.5 21.2" fill="none" stroke="black" stroke-width="7.2"/>
+    </mask>
+  </defs>
+  <path fill="url(#body)" fill-rule="evenodd" mask="url(#passing-orbit)" d="M20.8 8H39.5C48.8 8 53.5 13.5 51.1 22.4C49.8 27.1 47.1 30.1 43.2 32C47.3 33.7 48.7 37.2 47.5 42.1C45.4 50.8 39.8 56 29.2 56H9.2L20.8 8ZM28.8 17.8L26.4 27.3H35.2C38.8 27.3 41 25.7 41.8 22.4C42.5 19.5 41 17.8 37.7 17.8H28.8ZM24.4 36.1L22 46.2H30.8C34.7 46.2 37.1 44.6 37.9 41.1C38.7 37.9 37.1 36.1 33.7 36.1H24.4Z"/>
+  <path fill="url(#ribbon)" d="M10.8 34.1C6.8 37.8 3.6 42.4 5.2 44.1C9.5 48.8 43.8 34.9 56.1 20.5C59.5 16.4 59.5 14.6 54.4 15.4C61.4 12.5 62.6 16.4 58.6 22C47.4 37.8 10.1 53.7 3.4 46.1C0.4 42.7 5.5 37.2 10.8 34.1Z"/>
+</svg>
